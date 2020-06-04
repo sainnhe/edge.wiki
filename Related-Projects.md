@@ -1,0 +1,26 @@
+## About
+
+This wiki page lists some ports of this color scheme for other apps.
+
+This page can be edited by anyone. If you've ported this color scheme to another app, feel free to share it here ;)
+
+**Note**: The following projects are sorted by alphabet.
+
+### Code Editor
+
+- [Visual Studio Code](https://github.com/sainnhe/edge-vscode) by [@sainnhe](https://github.com/sainnhe)
+
+### Terminal Emulators
+
+- [Alacritty](https://github.com/sainnhe/edge/tree/master/alacritty) by [@sainnhe](https://github.com/sainnhe)
+- [Kitty](https://github.com/sainnhe/edge/tree/master/kitty) by [@sainnhe](https://github.com/sainnhe)
+- [Termite](https://github.com/sainnhe/edge/tree/master/termite) by [@manfredmjka](https://github.com/manfredmjka)
+- [Tilix](https://github.com/sainnhe/edge/tree/master/tilix) by [@sainnhe](https://github.com/sainnhe)
+- [Windows Terminal](https://github.com/sainnhe/edge/tree/master/wt) by [@danieltdt](https://github.com/danieltdt)
+
+### Other
+
+- [fzf](https://github.com/sainnhe/edge/tree/master/fzf) by [@manfredmjka](https://github.com/manfredmjka)
+- [tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe)
+- [Xresources](https://github.com/sainnhe/edge/tree/master/xresources) by [@sainnhe](https://github.com/sainnhe)
+- [zsh](https://github.com/sainnhe/edge/tree/master/zsh) by [@sainnhe](https://github.com/sainnhe)
