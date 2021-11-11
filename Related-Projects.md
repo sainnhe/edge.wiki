@@ -14,6 +14,7 @@ This page can be edited by anyone. If you've ported this color scheme to another
 
 - [Alacritty](https://github.com/sainnhe/edge/tree/master/alacritty) by [@sainnhe](https://github.com/sainnhe)
 - [Kitty](https://github.com/sainnhe/edge/tree/master/kitty) by [@sainnhe](https://github.com/sainnhe)
+- [Konsole](https://store.kde.org/c/1639787/) by [@sainnhe](https://github.com/sainnhe)
 - [Termite](https://github.com/sainnhe/edge/tree/master/termite) by [@manfredmjka](https://github.com/manfredmjka)
 - [Tilix](https://github.com/sainnhe/edge/tree/master/tilix) by [@sainnhe](https://github.com/sainnhe)
 - [Windows Terminal](https://github.com/sainnhe/edge/tree/master/wt) by [@danieltdt](https://github.com/danieltdt)
