@@ -25,7 +25,7 @@ This page can be edited by anyone. If you've ported this color scheme to another
 
 ### Other
 
-- [Firefox](https://github.com/sainnhe/minimal-functional-fox) by [@sainnhe](https://github.com/sainnhe/)
+- [Firefox](https://addons.mozilla.org/en-US/firefox/user/17205611/) by [@sainnhe](https://github.com/sainnhe/)
 - [fzf](https://github.com/sainnhe/edge/tree/master/fzf) by [@manfredmjka](https://github.com/manfredmjka)
 - [tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe)
 - [Xresources](https://github.com/sainnhe/edge/tree/master/xresources) by [@sainnhe](https://github.com/sainnhe)
