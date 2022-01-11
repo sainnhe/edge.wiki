@@ -17,6 +17,7 @@ This page can be edited by anyone. If you've ported this color scheme to another
 ### Terminal Emulators
 
 - [Alacritty](https://github.com/sainnhe/edge/tree/master/alacritty) by [@sainnhe](https://github.com/sainnhe)
+- [iTerm2](https://github.com/sainnhe/dotfiles/tree/master/.macos/iTerm2/colors) by [@sainnhe](https://github.com/sainnhe)
 - [Kitty](https://github.com/sainnhe/edge/tree/master/kitty) by [@sainnhe](https://github.com/sainnhe)
 - [Konsole](https://store.kde.org/c/1639787/) by [@sainnhe](https://github.com/sainnhe)
 - [Termite](https://github.com/sainnhe/edge/tree/master/termite) by [@manfredmjka](https://github.com/manfredmjka)
