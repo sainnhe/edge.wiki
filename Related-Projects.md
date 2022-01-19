@@ -30,4 +30,4 @@ This page can be edited by anyone. If you've ported this color scheme to another
 - [fzf](https://github.com/sainnhe/edge/tree/master/fzf) by [@manfredmjka](https://github.com/manfredmjka)
 - [tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe)
 - [Xresources](https://github.com/sainnhe/edge/tree/master/xresources) by [@sainnhe](https://github.com/sainnhe)
-- [zsh](https://github.com/sainnhe/edge/tree/master/zsh) by [@sainnhe](https://github.com/sainnhe)
+- [zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
