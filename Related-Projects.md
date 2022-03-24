@@ -19,8 +19,8 @@ Color reference: [/autoload/edge.vim](https://github.com/sainnhe/edge/blob/maste
 ### Terminal Emulators
 
 - [Alacritty](https://github.com/sainnhe/edge-extras/tree/master/alacritty) by [@sainnhe](https://github.com/sainnhe)
-- [iTerm2](https://github.com/sainnhe/edge-extras/tree/master/iterm) by [@mattbui](https://github.com/mattbui)
 - [iTerm2](https://github.com/sainnhe/dotfiles/tree/master/.macos/iTerm2/colors) by [@sainnhe](https://github.com/sainnhe)
+- [iTerm2](https://github.com/sainnhe/edge-extras/tree/master/iterm) by [@mattbui](https://github.com/mattbui)
 - [Kitty](https://github.com/sainnhe/edge-extras/tree/master/kitty) by [@sainnhe](https://github.com/sainnhe)
 - [Konsole](https://store.kde.org/c/1639787/) by [@sainnhe](https://github.com/sainnhe)
 - [Termite](https://github.com/sainnhe/edge-extras/tree/master/termite) by [@manfredmjka](https://github.com/manfredmjka)
@@ -30,7 +30,7 @@ Color reference: [/autoload/edge.vim](https://github.com/sainnhe/edge/blob/maste
 ### Other
 
 - [Firefox](https://addons.mozilla.org/en-US/firefox/user/17205611/) by [@sainnhe](https://github.com/sainnhe/)
-- [fzf](https://github.com/sainnhe/edge-extras/tree/master/fzf) by [@manfredmjka](https://github.com/manfredmjka)
-- [tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe)
+- [Fzf](https://github.com/sainnhe/edge-extras/tree/master/fzf) by [@manfredmjka](https://github.com/manfredmjka)
+- [Tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe)
 - [Xresources](https://github.com/sainnhe/edge-extras/tree/master/xresources) by [@sainnhe](https://github.com/sainnhe)
-- [zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
+- [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
