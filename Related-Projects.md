@@ -11,7 +11,7 @@ Color reference: [/autoload/edge.vim](https://github.com/sainnhe/edge/blob/maste
 ### IDE
 
 - [Visual Studio](https://marketplace.visualstudio.com/items?itemName=sainnhe.edge-vs) by [@sainnhe](https://github.com/sainnhe)
-- [XCode](https://github.com/sainnhe/edge-xcode) by [@sainnhe](https://github.com/sainnhe)
+- [XCode](https://git.sainnhe.dev/sainnhe/edge-xcode) by [@sainnhe](https://github.com/sainnhe)
 
 ### Code Editor
 
