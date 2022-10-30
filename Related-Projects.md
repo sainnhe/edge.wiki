@@ -32,6 +32,7 @@ Color reference: [/autoload/edge.vim](https://github.com/sainnhe/edge/blob/maste
 
 - [Firefox](https://addons.mozilla.org/en-US/firefox/user/17205611/) by [@sainnhe](https://github.com/sainnhe/)
 - [Fzf](https://github.com/sainnhe/edge-extras/tree/master/fzf) by [@manfredmjka](https://github.com/manfredmjka)
+- [Gitea](https://git.sainnhe.dev/sainnhe/gitea-theme-edge) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
 - [Tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe)
 - [Xresources](https://github.com/sainnhe/edge-extras/tree/master/xresources) by [@sainnhe](https://github.com/sainnhe)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
