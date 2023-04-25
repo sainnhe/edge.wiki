@@ -30,6 +30,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 
 ### Other
 
+- [dipc](https://github.com/doprz/dipc/) by [@doprz](https://github.com/doprz/)
 - [Firefox](https://addons.mozilla.org/en-US/firefox/user/17205611/) by [@sainnhe](https://github.com/sainnhe/)
 - [Fzf](https://github.com/sainnhe/edge-extras/tree/master/fzf) by [@manfredmjka](https://github.com/manfredmjka)
 - [Gitea](https://git.sainnhe.dev/sainnhe/gitea-themes) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
