@@ -27,6 +27,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [Termite](https://github.com/sainnhe/edge-extras/tree/master/termite) by [@manfredmjka](https://github.com/manfredmjka)
 - [Tilix](https://github.com/sainnhe/edge-extras/tree/master/tilix) by [@sainnhe](https://github.com/sainnhe)
 - [Windows Terminal](https://github.com/sainnhe/edge-extras/tree/master/wt) by [@danieltdt](https://github.com/danieltdt)
+- [XFCE Terminal](https://github.com/xelser/edge-xfce4-terminal) by [xelser](https://github.com/xelser/)
 
 ### Other
 
@@ -34,6 +35,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [Firefox](https://addons.mozilla.org/en-US/firefox/user/17205611/) by [@sainnhe](https://github.com/sainnhe/)
 - [Fzf](https://github.com/sainnhe/edge-extras/tree/master/fzf) by [@manfredmjka](https://github.com/manfredmjka)
 - [Gitea](https://git.sainnhe.dev/sainnhe/gitea-themes) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
+- [GTK](https://github.com/xelser/edge-gtk) by [xelser](https://github.com/xelser/)
 - [Tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe)
 - [Xresources](https://github.com/sainnhe/edge-extras/tree/master/xresources) by [@sainnhe](https://github.com/sainnhe)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
