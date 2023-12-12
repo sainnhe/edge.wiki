@@ -14,11 +14,11 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [XCode](https://git.sainnhe.dev/sainnhe/edge-xcode) by [@sainnhe](https://github.com/sainnhe)
 
 ### Code Editor
-- [Gedit](https://github.com/xelser/gruvbox-gtksourceview) by [@xelser](https://github.com/xelser/)
-- [Mousepad](https://github.com/xelser/gruvbox-gtksourceview) by [@xelser](https://github.com/xelser/)
-- [Pluma](https://github.com/xelser/gruvbox-gtksourceview) by [@xelser](https://github.com/xelser/)
+- [Gedit](https://github.com/xelser/edge-gtksourceview) by [@xelser](https://github.com/xelser/)
+- [Mousepad](https://github.com/xelser/edge-gtksourceview) by [@xelser](https://github.com/xelser/)
+- [Pluma](https://github.com/xelser/edge-gtksourceview) by [@xelser](https://github.com/xelser/)
 - [Visual Studio Code](https://github.com/sainnhe/edge-vscode) by [@sainnhe](https://github.com/sainnhe)
-- [Xed](https://github.com/xelser/gruvbox-gtksourceview) by [@xelser](https://github.com/xelser/)
+- [Xed](https://github.com/xelser/edge-gtksourceview) by [@xelser](https://github.com/xelser/)
 
 ### Terminal Emulators
 
