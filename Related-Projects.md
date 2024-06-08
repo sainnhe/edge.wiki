@@ -44,5 +44,6 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [Papirus Folders](https://github.com/xelser/edge-papirus-folders) by [xelser](https://github.com/xelser/)
 - [Polybar](https://github.com/xelser/edge-polybar) by [xelser](https://github.com/xelser/)
 - [Tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe)
+- [Waybar](https://github.com/xelser/edge-waybar) by [xelser](https://github.com/xelser/)
 - [Xresources](https://github.com/sainnhe/edge-extras/tree/master/xresources) by [@sainnhe](https://github.com/sainnhe)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
