@@ -11,7 +11,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 ### IDE
 
 - [Visual Studio](https://marketplace.visualstudio.com/items?itemName=sainnhe.edge-vs) by [@sainnhe](https://github.com/sainnhe)
-- [XCode](https://git.sainnhe.dev/sainnhe/edge-xcode) by [@sainnhe](https://github.com/sainnhe)
+- [XCode](https://github.com/sainnhe/edge-xcode) by [@sainnhe](https://github.com/sainnhe)
 
 ### Code Editor
 - [Gedit](https://github.com/xelser/edge-gtksourceview) by [@xelser](https://github.com/xelser/)
@@ -39,7 +39,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [Dunst](https://github.com/xelser/edge-dunst) by [xelser](https://github.com/xelser/)
 - [Firefox](https://addons.mozilla.org/en-US/firefox/user/17205611/) by [@sainnhe](https://github.com/sainnhe/)
 - [Fzf](https://github.com/sainnhe/edge-extras/tree/master/fzf) by [@manfredmjka](https://github.com/manfredmjka)
-- [Gitea](https://git.sainnhe.dev/sainnhe/gitea-themes) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
+- [Gitea](https://github.com/sainnhe/gitea-themes) by [@sainnhe](https://github.com/sainnhe)
 - [GTK](https://github.com/xelser/edge-gtk) by [xelser](https://github.com/xelser/)
 - [Papirus Folders](https://github.com/xelser/edge-papirus-folders) by [xelser](https://github.com/xelser/)
 - [Polybar](https://github.com/xelser/edge-polybar) by [xelser](https://github.com/xelser/)
